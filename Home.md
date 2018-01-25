@@ -7,7 +7,7 @@ https://www.myetherwallet.com/
 Keep the private and public key properly.
 
 1. Download claymore miner here.
-Latest is 10.2. Direct  claymore download link. https://mega.nz/#F!O4YA2JgD!n2b4iSHQDruEsYUvTQP5_w
+Latest is 10.6. Direct  claymore download link. https://mega.nz/#F!O4YA2JgD!n2b4iSHQDruEsYUvTQP5_w
 If you need to read more information on Claymore  usage it is https://bitcointalk.org/index.php?topic=1433925.0 
 
 1. You have to ensure graphic card(s)  are properly installed in the system displaying correct driver in device manager or Linux ( shown in terminal or system setting ) 
